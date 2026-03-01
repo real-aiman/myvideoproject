@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #e0e5ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+.keyboard {
+    padding: 20px;
+    border-radius: 20px;
+    background: #e0e5ec;
+    box-shadow: 20px 20px 60px #c7ccd1,
+                -20px -20px 60px #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.key {
+    border: none;
+    padding: 18px 22px;
+    border-radius: 12px;
+    background: #e0e5ec;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 8px 8px 15px #c7ccd1,
+                -8px -8px 15px #ffffff;
+    transition: all 0.2s ease;
+}
+
+.key:active {
+    transform: translateY(2px);
+    box-shadow:
+        inset 4px 4px 8px #c7ccd1,
+        inset -4px -4px 8px #ffffff,
+        0 0 15px rgba(0, 123, 255, 0.9);
+}
+
+
+.key:hover {
+    box-shadow:
+        8px 8px 15px #c7ccd1,
+        -8px -8px 15px #ffffff,
+        0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+
+.space {
+    padding: 18px 120px;
+    font-size: 14px;
+}
